@@ -1,0 +1,13 @@
+.env
+.claude/
+/data/
+backend/data/uploads/
+backend/data/thumbs/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.DS_Store
+*.egg-info/
+.pytest_cache/
